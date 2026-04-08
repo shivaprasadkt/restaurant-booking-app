@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Bookings | Premium Restaurant Reservations</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="glass-header">
+                <h1>Gourmet Bookings</h1>
+                <p>Reserve your perfect dining experience.</p>
+                <div style="margin-top: 1.5rem;">
+                    <a href="admin.html" class="btn-secondary" style="text-decoration:none; padding: 0.4rem 1rem; border-radius: 20px; font-size: 0.85rem; opacity: 0.8;">Admin Login</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Booking Section -->
+        <main class="booking-section">
+            <div class="card search-card">
+                <h2>Find a Table</h2>
+                <form id="search-form" class="search-form">
+                    <div class="input-group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="time">Time</label>
+                        <select id="time" required>
+                            <option value="" disabled selected>Select Time</option>
+                            <option value="17:00">5:00 PM</option>
+                            <option value="18:00">6:00 PM</option>
+                            <option value="19:00">7:00 PM</option>
+                            <option value="20:00">8:00 PM</option>
+                            <option value="21:00">9:00 PM</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="guests">Guests</label>
+                        <input type="number" id="guests" min="1" max="10" value="2" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Search Availability</button>
+                </form>
+            </div>
+
+            <!-- Results Section (Hidden initially) -->
+            <div id="results-section" class="card results-card hidden">
+                <h2>Available Tables</h2>
+                <div id="tables-container" class="tables-grid">
+                    <!-- Dynamic tables will be injected here -->
+                </div>
+            </div>
+
+            <!-- Booking Form (Hidden initially) -->
+            <div id="booking-form-section" class="card booking-form-card hidden">
+                <h2>Complete Reservation</h2>
+                <p class="summary-text" id="booking-summary"></p>
+                <form id="booking-form" class="booking-form">
+                    <div class="input-group">
+                        <label for="guest-name">Full Name</label>
+                        <input type="text" id="guest-name" placeholder="John Doe" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="guest-email">Email Address</label>
+                        <input type="email" id="guest-email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" id="cancel-btn" class="btn-secondary">Cancel</button>
+                        <button type="submit" class="btn-primary">Confirm Booking</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Success Message (Hidden initially) -->
+            <div id="success-section" class="card success-card hidden">
+                <div class="success-icon">✓</div>
+                <h2>Booking Confirmed!</h2>
+                <p>We've saved your table. We look forward to seeing you!</p>
+                <button id="book-another-btn" class="btn-secondary mt-2">Book Another Table</button>
+            </div>
+            
+            <!-- Loading overlay -->
+            <div id="loading" class="loading-overlay hidden">
+                <div class="spinner"></div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Application Logic -->
+    <script src="app.js"></script>
+</body>
+</html>

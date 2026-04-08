@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Gourmet Bookings</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container" style="max-width: 1200px;">
+        <!-- Hero Section -->
+        <header class="hero" style="padding: 2rem 1rem;">
+            <div class="glass-header">
+                <h1 style="font-size: 2.5rem;">Admin Dashboard</h1>
+                <p>Manage your restaurant reservations.</p>
+                <a href="index.html" class="btn-secondary" style="display:inline-block; margin-top:1rem; text-decoration:none; padding: 0.5rem 1rem;">&larr; Back to Home</a>
+            </div>
+        </header>
+
+        <main class="booking-section">
+            <!-- Login Card -->
+            <div id="login-section" class="card search-card" style="max-width: 500px; margin: 0 auto;">
+                <h2>Admin Access Required</h2>
+                <form id="login-form" class="search-form" style="flex-direction: column; align-items: stretch;">
+                    <div class="input-group">
+                        <label for="admin-password">Password</label>
+                        <input type="password" id="admin-password" placeholder="Enter password (Admin)" required>
+                    </div>
+                    <button type="submit" class="btn-primary" style="margin-top: 1rem;">Login</button>
+                </form>
+                <p id="login-error" style="color: #ef4444; margin-top: 1rem; display: none; font-weight: 500; text-align: center;">Incorrect password. Try again.</p>
+            </div>
+
+            <!-- Dashboard Section (Hidden initially) -->
+            <div id="dashboard-section" class="card results-card hidden">
+                <h2>All Bookings</h2>
+                <div style="overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse; margin-top: 1rem; text-align: left;">
+                        <thead>
+                            <tr style="border-bottom: 2px solid var(--border-color); color: var(--text-muted); background: rgba(0,0,0,0.2);">
+                                <th style="padding: 1rem;">ID</th>
+                                <th style="padding: 1rem;">Guest Name</th>
+                                <th style="padding: 1rem;">Email</th>
+                                <th style="padding: 1rem;">Date</th>
+                                <th style="padding: 1rem;">Time</th>
+                                <th style="padding: 1rem;">Table #</th>
+                                <th style="padding: 1rem;">Guests</th>
+                            </tr>
+                        </thead>
+                        <tbody id="bookings-table-body">
+                            <!-- Dynamic rows will be injected here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- Loading overlay -->
+            <div id="loading" class="loading-overlay hidden">
+                <div class="spinner"></div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Application Logic -->
+    <script src="admin.js"></script>
+</body>
+</html>
