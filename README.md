@@ -4,8 +4,6 @@
 
 A full-stack, premium restaurant reservation system. It features a modern, glassmorphism-inspired dark mode UI for the customers, and a secure backend powered by Node.js, Express, and PostgreSQL. It also includes an integrated Admin Dashboard for managing all incoming bookings.
 
-![Admin Dashboard Screenshot](./assets/admin.png)  
-
 ## 🌟 Features
 
 - **Dynamic Booking System**: Customers can search for available tables based on their party size, date, and time.
