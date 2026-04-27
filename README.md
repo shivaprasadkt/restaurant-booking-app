@@ -2,7 +2,7 @@
 
 ![Home Page Screenshot](./assets/home.png)
 
-A full-stack, premium restaurant reservation system. It features a modern, glassmorphism-inspired dark mode UI for the customers, and a secure backend powered by Node.js, Express, and PostgreSQL. It also includes an integrated Admin Dashboard for managing all incoming bookings.
+A full-stack, premium restaurant reservation system. It features a modern, glassmorphism-inspired dark mode UI for the customers, and a secure backend powered by Node.js, Express and PostgreSQL. It also includes an integrated Admin Dashboard for managing all incoming bookings.
 
 ## 🌟 Features
 
